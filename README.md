@@ -1,16 +1,55 @@
-## Hi there 👋
+# [프로젝트명]
 
-<!--
-**gjdbsgur990916-cmy/gjdbsgur990916-cmy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> [한 줄 소개 - 이 프로젝트가 무엇을 하는지 핵심만]
 
-Here are some ideas to get you started:
+[![Demo](https://img.shields.io/badge/Demo-Live-success)](데모링크)
+[![License](https://img.shields.io/badge/License-MIT-blue)](LICENSE)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📖 목차
+- [프로젝트 소개](#-프로젝트-소개)
+- [주요 기능](#-주요-기능)
+- [기술 스택](#-기술-스택)
+- [아키텍처](#-아키텍처)
+- [실행 방법](#-실행-방법)
+- [트러블슈팅](#-트러블슈팅)
+- [회고](#-회고)
+
+## 🎯 프로젝트 소개
+
+### 배경 및 목적
+[왜 이 프로젝트를 만들었는지, 어떤 문제를 해결하고자 했는지 서술]
+
+예시: 
+> 기존 학습 커뮤니티들은 실시간 소통 기능이 부족하다는 문제를 느껴, 
+> WebSocket 기반 실시간 채팅 기능을 갖춘 스터디 매칭 플랫폼을 개발했습니다.
+
+### 개발 기간
+`YYYY.MM ~ YYYY.MM` (총 [N]주)
+
+### 팀 구성
+- [개인 프로젝트 / 팀 프로젝트 (N명)]
+- 담당 역할: [예: 백엔드 API 설계 및 구현, 인증 로직 전담]
+
+## ✨ 주요 기능
+
+- **[기능 1]**: [간단 설명]
+- **[기능 2]**: [간단 설명]
+- **[기능 3]**: [간단 설명]
+
+### 🖼️ 화면 미리보기
+![demo](스크린샷 이미지 경로)
+
+> GIF나 스크린샷을 꼭 넣으세요! 글보다 훨씬 효과적입니다.
+
+## 🛠️ 기술 스택
+
+| 분류 | 기술 |
+|------|------|
+| Backend | Spring Boot, Java 17 |
+| Database | MySQL, Redis |
+| Infra | AWS EC2, Docker, Nginx |
+| CI/CD | GitHub Actions |
+| 협업 도구 | Notion, Slack, Figma |
+
+## 🏗️ 아키텍처
+
